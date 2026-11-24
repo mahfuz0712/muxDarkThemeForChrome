@@ -1,0 +1,10 @@
+{
+  "background": "#000000",
+  "surface": "#05090B",
+  "accent": "#00D9F5",
+  "accentMuted": "#00AFC8",
+  "text": "#E7F4F6",
+  "textMuted": "#8BA5AA",
+  "textDim": "#52686D",
+  "border": "#003B46"
+}

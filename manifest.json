@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "MUX Dark",
+  "version": "1.0.0",
+  "description": "A pure black and cyan Chrome theme by Mahfuz.",
+  "theme": {
+    "colors": {
+      "frame": [0, 0, 0],
+      "frame_inactive": [0, 0, 0],
+      "frame_incognito": [0, 0, 0],
+      "frame_incognito_inactive": [0, 0, 0],
+      "toolbar": [5, 9, 11],
+      "tab_text": [231, 244, 246],
+      "tab_background_text": [82, 104, 109],
+      "tab_background_separator": [0, 59, 70],
+      "bookmark_text": [231, 244, 246],
+      "toolbar_text": [231, 244, 246],
+      "toolbar_button_icon": [0, 217, 245],
+      "omnibox_background": [3, 12, 15],
+      "omnibox_text": [231, 244, 246],
+      "ntp_background": [0, 0, 0],
+      "ntp_text": [231, 244, 246],
+      "ntp_link": [0, 217, 245],
+      "ntp_header": [0, 217, 245],
+      "ntp_section": [5, 9, 11],
+      "ntp_section_text": [231, 244, 246],
+      "ntp_section_link": [0, 217, 245],
+      "button_background": [0, 40, 48]
+    },
+    "tints": {
+      "buttons": [0.52, 0.95, 0.5],
+      "frame": [0.52, 0.95, 0.0],
+      "background_tab": [0.52, 0.5, 0.1]
+    }
+  }
+}
