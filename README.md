@@ -1,4 +1,4 @@
-# MUX Dark — Chrome Edition
+# Mux Dark Theme For Chrome
 
 A minimalist Chrome theme featuring a pure black interface and cyan accents.
 
